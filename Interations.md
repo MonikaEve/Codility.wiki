@@ -9,8 +9,8 @@ I fixed those cases and to make the most of the challenge I found a medium artic
 This is great, because he documented his thought process in the video. So if you are new to programming, definitely check it out.
 
 From this video I learned that I should:
-* start with the comments
-* Each line of comment should state a requirement. For example the first line of comment would be //Check if input N is integer
+* start with the comments which contain the requirements in the correct order
+* write your approach as comments first
 * then start coding from the top to the bottom, so start with the is integer check and work yourself to the core problem
 
 As I uploaded the code, I noticed that it is quite long and it could definitely be written with less lines. However I decided to just leave it, because I like its readability. Let me know what you think.
