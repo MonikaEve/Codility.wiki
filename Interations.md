@@ -12,5 +12,5 @@ From this video I learned that I should:
 * Each line of comment should state a requirement. For example the first line of comment would be //Check if input N is integer
 * then start coding from the top to the bottom, so start with the is integer check and work yourself to the core problem
 
-As I uploaded the code, I noticed that it is quite long and it could definitely be written with less lines. However I decided to just leave it, because I like its readability. Let me know what you think
+As I uploaded the code, I noticed that it is quite long and it could definitely be written with less lines. However I decided to just leave it, because I like its readability. Let me know what you think.
 Now feel free to check out my code.
