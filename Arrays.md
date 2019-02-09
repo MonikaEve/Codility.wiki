@@ -4,6 +4,7 @@ For this lesson I applied the lessons learned from the previous one and started 
 * for, while or foreach loops should be used, if the original array is manipulated
 * the map function should be used if a copy of the original array is needed
 * the reduce function returns a single value after it iterated through all elements
-In this case I need the odd occurrence (a single value) in an array full of pairs and one odd occurrence. So using the reduce function and returning the accumulator value it created should be perfectly fine. But how can I find the odd occurrence? I did some research on that and found a python solution using the XOR operator. Luckily I read earlier that Javascript supports bitwise operators, so my search was done. The reduce function with a XOR operator did the job. 
-[XOR - Bitwise Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators#(Bitwise_NOT))   
+
+In this case I need the odd occurrence (a single value) in an array full of pairs and one odd occurrence. So using the reduce function and returning the accumulator value it created should be perfectly fine. But how can I find the odd occurrence? I did some research on that and found a python solution using the XOR operator. Luckily I read earlier that Javascript supports bitwise operators, so my search was done. The reduce function with a XOR operator did the job.     
+[XOR - Bitwise Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators#(Bitwise_NOT))      
 [Reduce function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)
