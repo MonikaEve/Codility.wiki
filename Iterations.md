@@ -1,8 +1,8 @@
 # BinaryGap
 
-This is the first challenge. On my first attempt I just focused on solving the main problem (finding the binary gap). My code worked initially, but I was ignorant towards the following cases:
+This is the first challenge. On my first attempt I just focused on solving the main problem (finding the binary gap). My code worked initially, however I didn't consider the following cases.:
 * is the value passed into the function a number?
-* is the number N inside the given interval?
+* is the number N inside the given interval?  
 
 I fixed those cases and to make the most of the challenge I found a medium article on how to solve the challenge: 
 [ How to solve the binary gap, Manny Codes](https://medium.com/@mannycodes/how-to-solve-binary-gap-cda3c3e980b8). 
