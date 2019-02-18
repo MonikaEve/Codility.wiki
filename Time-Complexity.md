@@ -17,6 +17,8 @@ To be honest: This task confused me quite a bit and I made the following assumpt
 * if the array is empty [] the function should return 1 
 * if the array has one only one element, which is the number 1 then the function should return 2
 * if the array has only one element, which is bigger than 1 (I used two in my test case), the function should return 1
+* if there is a duplicate value in the array, the function should return 0
+* if the values are outside the given interval, the function should return 0
         
 Luckily those assumptions were correct. For my first attempt I chose to solve the problem with a loop and XOR operator. After I've done some research I found the mathematical approach, which I find a lot better.   
 
