@@ -16,10 +16,15 @@ Test Cases:
 To be honest: This task confused me quite a bit and I made the following assumptions:  
 * if the array is empty [] the function should return 1 
 * if the array has one only one element, which is the number 1 then the function should return 2
-* if the array has only one element, which is bigger than 1 (I used two in my test case), the function should return 1  
+* if the array has only one element, which is bigger than 1 (I used two in my test case), the function should return 1
+        
 Luckily those assumptions were correct. For my first attempt I chose to solve the problem with a loop and XOR operator. After I've done some research I found the mathematical approach, which I find a lot better.   
+
 Test Cases:
 * []
 * [1]
 * [2]
-* [0,1]   
+* [0,1]     
+
+Improvement to reusable function:   
+The function that checks if every element of an array is in a given interval now uses the Math.min() and Math.max() functions instead of array.Prototype.every();
