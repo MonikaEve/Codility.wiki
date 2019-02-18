@@ -11,3 +11,15 @@ Test Cases:
 * X= 1, Y and D = 1000000000
 * X=10, Y=99, D=10
 * X=10, Y=82, D=30
+
+# PermMissingElement
+To be honest: This task confused me quite a bit and I made the following assumptions:  
+* if the array is empty [] the function should return 1 
+* if the array has one only one element, which is the number 1 then the function should return 2
+* if the array has only one element, which is bigger than 1 (I used two in my test case), the function should return 1  
+Luckily those assumptions were correct. For my first attempt I chose to solve the problem with a loop and XOR operator. After I've done some research I found the mathematical approach, which I find a lot better.   
+Test Cases:
+* []
+* [1]
+* [2]
+* [0,1]   
