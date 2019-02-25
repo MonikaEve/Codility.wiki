@@ -30,3 +30,6 @@ Test Cases:
 
 Improvement to reusable function:   
 The function that checks if every element of an array is in a given interval now uses the Math.min() and Math.max() functions instead of array.Prototype.every();
+
+# Tape Equilibrium
+This was going quite well. I initially got 50% because the logic worked, but my performance test failed, because I wrote inefficient and too complicated code. So I calculated the differences between the left and the right side correctly, but I stored all the results in a new array and returned the min value. The fix contains an if statement which checks if the previous smallest difference is bigger than the current one and if it is, the value is overwritten. No useless array. 
